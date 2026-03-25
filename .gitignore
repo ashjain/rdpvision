@@ -1,0 +1,32 @@
+# Virtual environments
+qwen_vl_env/
+phi4_env/
+
+# Model weights (too large for git)
+Qwen3-VL-8B-Instruct/
+Phi-4-reasoning-vision-15B/
+
+# Video files
+*.mp4
+
+# Runtime files
+*.log
+*.pid
+.vllm.pid
+
+# Generated output
+report*.txt
+
+# Test images
+*.jpg
+
+# Backup files
+*.bak
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+dist/
+build/
